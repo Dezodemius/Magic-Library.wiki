@@ -13,4 +13,6 @@
 
     GET my_index
 
+[Подробнее](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-create-index.html)
+
 ***
