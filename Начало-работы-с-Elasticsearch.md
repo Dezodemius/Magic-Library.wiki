@@ -52,6 +52,7 @@ Kibana работает только из консоли. Запуск анал�
 
 Получить архивы используемых плагинов можно по [ссылке](https://drive.google.com/drive/folders/1cRshqW3HuHD_5j4SH6IrbZxunt-WlKC8?usp=sharing).
 
-В данный момент используются плагин русской морфологии *analysis-morphology-7.8.0* и плагин для извлечения вложений файлов *ingest-attachment*. Плагин ingest-attachment можно установить без дополнительного скачивания архива, а выполнив в командной строке `.\bin\elasticsearch-plugin.bat install ingest-attachment`.
+В данный момент используются плагин русской морфологии *analysis-morphology-7.8.0* и плагин для извлечения вложений файлов *ingest-attachment*. Плагин ingest-attachment можно установить без дополнительного скачивания архива, а выполнив в командной строке `.\bin\elasticsearch-plugin.bat install ingest-attachment`.  
+[Подробнее](https://www.elastic.co/guide/en/elasticsearch/plugins/master/ingest-attachment.html)
 
 ***
