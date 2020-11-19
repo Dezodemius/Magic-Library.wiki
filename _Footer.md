@@ -1,0 +1,1 @@
+[Home](https://github.com/Dezodemius/Magic-Library/wiki)
