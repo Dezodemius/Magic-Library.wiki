@@ -1,7 +1,7 @@
 # Как установить?
 
 Требуемая версия Elasticsearch: [скачать версию 7.8.0 для Windows](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.8.0-windows-x86_64.zip)  
-Требуемая версия Kibana: [скачать версию 7.8.0 для Windows](https://www.elastic.co/downloads/past-releases/kibana-7-8-0)  
+Требуемая версия Kibana: [скачать версию 7.8.0 для Windows](https://artifacts.elastic.co/downloads/kibana/kibana-7.8.0-windows-x86_64.zip)  
 Для каждого из инструментов скачать и распаковать архив.  
 
 > **Важно:** архив с ES нужно распаковать на тот диск, на котором планируется проводить работы. Сам ES не устанавливается в системе, и работает из той папки, в которую был распакован архив. Kibana можно установить куда угодно.  
